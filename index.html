@@ -242,12 +242,12 @@ footer {
     </div>
 
     <div class="section">
-      <h3>แผนการเรียนที่กำลังสนใจ</h3>
+      <h3>งานอดิเรก</h3>
       <p class="intro" id="intro"></p>
     </div>
 
     <button class="back" onclick="goBack()">
-      ← กลับหน้าหลัก
+      ← ออกไปปปปป
     </button>
 
   </div>
@@ -379,12 +379,14 @@ function openProfile(index) {
   document.getElementById("name").textContent = p.name;
   document.getElementById("role").textContent = p.role;
   document.getElementById("intro").textContent = p.intro;
+  document.getElementById("intro").textContent = p.intro;
 
   const fields = [
     ["ชื่อเล่น", p.nickname],
     ["อายุ", p.age],
     ["ชั้นเรียน", p.classroom],
     ["โรงเรียน", p.school],
+    ["ความสามารถ", p.skill],
     ["หน้าที่ในกลุ่ม", p.role]
   ];
 
